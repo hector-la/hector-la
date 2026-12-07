@@ -4,6 +4,12 @@ Hi, I'm Hector. I'm a student at [ESPOL](https://www.espol.edu.ec) in Ecuador an
 
 Most of my time goes into making small robots drive themselves: reading LiDAR data, building maps, planning a path and getting a real car to follow it without hitting the wall. I like the moment when something that worked in simulation finally works on the track, and I like even more writing down how we got there so the next person doesn't have to start from zero.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hector-la/politos-racing-roboracer-ecuador-2026/main/media/gifs/laps.gif" alt="Our 1:10 car completing laps on the track" width="720">
+  <br>
+  <sub>Our car running laps at IRO Ecuador 2026, using only LiDAR, a map and a lot of tuning.</sub>
+</p>
+
 ## What I'm up to
 
 - Leading AIROS and helping new members get their first robot running
@@ -17,6 +23,8 @@ Most of my time goes into making small robots drive themselves: reading LiDAR da
 | [**Polito's Racing · IRO Ecuador 2026**](https://github.com/hector-la/politos-racing-roboracer-ecuador-2026) | Our write-up of the RoboRacer competition, where the team took first place. Covers the full pipeline from mapping to Pure Pursuit, the mistakes, and what we'd do differently. |
 | [**Tutorial-Ros2Humble**](https://github.com/hector-la/Tutorial-Ros2Humble) | A ROS 2 Humble course built from scratch, from installing Ubuntu to a final mini-project. Written in Spanish, with code that was actually tested. |
 | [**AutoDRIVE DevKit Starter**](https://github.com/hector-la/AutoDRIVE_DevKit_Starter) | Step-by-step setup for the AutoDRIVE simulator and its ROS 2 bridge, so you can drive an F1TENTH car in simulation in one sitting. |
+
+More of my work: [Follow the Gap](https://github.com/hector-la/follow-the-gap-f1tenth) (reactive controller that overtakes in simulation), [Snap](https://github.com/hector-la/snap-urls) (URL shortener with analytics) and the [AIROS interview booking site](https://github.com/hector-la/entrevistas-aspirantes-airos).
 
 ## Tools I use
 

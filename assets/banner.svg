@@ -461,6 +461,6 @@
 <circle cx="860" cy="272" r="5" fill="#f0f6fc"/>
 <text x="872" y="276" class="t" font-size="11" fill="#8b949e">lidar · 10 Hz</text>
 <text x="70" y="128" class="t" font-size="58" font-weight="700" fill="#f0f6fc">Hector La Mota</text>
-<text x="72" y="168" class="t" font-size="22" fill="#3fb950">autonomous driving · ROS 2 · robotics</text>
-<text x="72" y="204" class="t" font-size="17" fill="#8b949e">ESPOL, Ecuador  /  President of AIROS</text>
+<text x="72" y="168" class="t" font-size="22" fill="#3fb950">mechatronics · embedded systems · robotics</text>
+<text x="72" y="204" class="t" font-size="17" fill="#8b949e">Mechatronics Engineering @ ESPOL  /  President of AIROS</text>
 </svg>

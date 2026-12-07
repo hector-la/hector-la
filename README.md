@@ -4,12 +4,6 @@ Hi, I'm Hector. I'm a student at [ESPOL](https://www.espol.edu.ec) in Ecuador an
 
 Most of my time goes into making small robots drive themselves: reading LiDAR data, building maps, planning a path and getting a real car to follow it without hitting the wall. I like the moment when something that worked in simulation finally works on the track, and I like even more writing down how we got there so the next person doesn't have to start from zero.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hector-la/politos-racing-roboracer-ecuador-2026/main/media/gifs/laps.gif" alt="Our 1:10 car completing laps on the track" width="720">
-  <br>
-  <sub>Our car running laps at IRO Ecuador 2026, using only LiDAR, a map and a lot of tuning.</sub>
-</p>
-
 ## What I'm up to
 
 - Leading AIROS and helping new members get their first robot running

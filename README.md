@@ -31,4 +31,4 @@ Day to day that means SLAM Toolbox, particle filters, Pure Pursuit, RViz, VESC m
 
 ## Say hi
 
-[hectorla@espol.edu.ec](mailto:hectorla@espol.edu.ec)
+[LinkedIn](https://www.linkedin.com/in/h%C3%A9ctor-la-mota-/) · [hectorla@espol.edu.ec](mailto:hectorla@espol.edu.ec)
